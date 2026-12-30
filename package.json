@@ -1,0 +1,39 @@
+{
+  "name": "goblintown",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Official website for GOBLINTOWN — an immersive fantasy family adventure by Kasdan Co.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "placeholders": "node scripts/generate-placeholders.mjs",
+    "check": "npm run typecheck && npm run lint && npm run build",
+    "qa:functional": "node scripts/qa-functional.mjs",
+    "qa:screens": "node scripts/qa-screens.mjs qa-screens http://localhost:3000 1440 900 /"
+  },
+  "dependencies": {
+    "lucide-react": "^1.97.0",
+    "motion": "^15.0.4",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "postcss": "^8.5.35",
+    "puppeteer-core": "^26.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
